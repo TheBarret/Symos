@@ -4,6 +4,16 @@ A tiny x86/64 bootable hobby kernel, custom low-memory, single-threaded, singlet
 
 <img width="1286" height="863" alt="bootlog" src="https://github.com/user-attachments/assets/1c52ea23-4598-48d5-9487-8a61f509aeff" />  
 
+### Third-party Software Licenses
+
+`SymOS` uses several libraries and apps that come with their own respected licenses:  
+
+- Lz4 compressor    : [lz4-repo](https://github.com/lz4/lz4)
+- Limine bootloader : [mintsuki](https://github.com/limine-bootloader/limine)  
+- Flanterm          : [mintsuki](https://github.com/mintsuki/)  
+- CC-runtimes       : [mintsuki](https://github.com/mintsuki/)  
+
+*If I forget one, please let me know!*  
 
 # File structure
 
