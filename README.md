@@ -11,7 +11,8 @@ A tiny x86/64 bootable hobby kernel, custom low-memory, single-threaded, singlet
 - Lz4 compressor    : [lz4-repo](https://github.com/lz4/lz4)
 - Limine bootloader : [mintsuki](https://github.com/limine-bootloader/limine)  
 - Flanterm          : [mintsuki](https://github.com/mintsuki/)  
-- CC-runtimes       : [mintsuki](https://github.com/mintsuki/)  
+- CC-runtimes       : [mintsuki](https://github.com/mintsuki/)
+- Debian PSF assets : [Debian](https://packages.debian.org/unstable/fonts/psf-unifont)  
 
 *If I forget one, please let me know!*  
 
