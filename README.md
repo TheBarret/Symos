@@ -258,7 +258,7 @@ path: `\kernel\src\core\dev`
     bool vfs_readdir(const char *path, size_t *iter, char *name);
 ```
 
-# Devices
+# Services
 path: `\kernel\src\core\services`
 
 ### logger.h
